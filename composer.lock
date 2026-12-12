@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "cbfd9b61d754be26b06430c2062d0d74",
+    "content-hash": "c9b18ec5f7a7433b7b979afad8955d68",
     "packages": [],
     "packages-dev": [
         {
@@ -75,22 +75,22 @@
         },
         {
             "name": "llm/skills",
-            "version": "1.22.0",
+            "version": "1.23.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/roxblnfk/skills.git",
-                "reference": "067431ca02dd6e5c1636025f11ca84a3d005235f"
+                "reference": "e2429fc68a38a57dd36ea932df39b72f00528ba6"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/roxblnfk/skills/zipball/067431ca02dd6e5c1636025f11ca84a3d005235f",
-                "reference": "067431ca02dd6e5c1636025f11ca84a3d005235f",
+                "url": "https://api.github.com/repos/roxblnfk/skills/zipball/e2429fc68a38a57dd36ea932df39b72f00528ba6",
+                "reference": "e2429fc68a38a57dd36ea932df39b72f00528ba6",
                 "shasum": ""
             },
             "require": {
                 "composer-plugin-api": "^2.0",
                 "internal/path": "^1.4",
-                "php": ">=8.2"
+                "php": ">=8.1"
             },
             "require-dev": {
                 "bamarni/composer-bin-plugin": "^1.8",
@@ -113,7 +113,7 @@
                 "bamarni-bin": {
                     "bin-links": true,
                     "forward-command": false,
-                    "target-directory": "tools"
+                    "target-directory": "vendor-bin"
                 }
             },
             "autoload": {
@@ -153,7 +153,7 @@
                     "type": "boosty"
                 }
             ],
-            "time": "2026-11-23T11:47:24+00:00"
+            "time": "2026-11-27T21:39:34+00:00"
         },
         {
             "name": "phar-io/composer-distributor",
