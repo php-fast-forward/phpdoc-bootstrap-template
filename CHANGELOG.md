@@ -5,7 +5,7 @@ All notable changes to this project are documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project follows [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [2.2.6] - 2026-12-12
+## [2.2.6] - 2026-12-27
 
 ### Changed
 
@@ -14,6 +14,12 @@ and this project follows [Semantic Versioning](https://semver.org/spec/v2.0.0.ht
   Update dependencies: `llm/skills`.
 
   ([#26](https://github.com/php-fast-forward/phpdoc-bootstrap-template/pull/26), @dependabot[bot])
+
+- chore(deps): bump shivammathur/setup-php from 2.40.0 to 2.41.0 in the github-actions group
+
+  Update dependencies: `shivammathur/setup-php`.
+
+  ([#30](https://github.com/php-fast-forward/phpdoc-bootstrap-template/pull/30), @dependabot[bot])
 
 ## [2.2.5] - 2026-11-25
 
