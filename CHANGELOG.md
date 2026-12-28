@@ -5,6 +5,12 @@ All notable changes to this project are documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project follows [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.3.0] - 2026-12-28
+
+### Added
+
+- Configure Renovate to propose stable GitHub skill source updates from `skills.json` using caret constraints without a `v` prefix, preserving local sources and Dependabot ownership of other dependencies. ([#33](https://github.com/php-fast-forward/phpdoc-bootstrap-template/pull/33))
+
 ## [2.2.7] - 2026-12-28
 
 ### Changed
@@ -130,6 +136,7 @@ and this project follows [Semantic Versioning](https://semver.org/spec/v2.0.0.ht
 
 **Full Changelog**: https://github.com/php-fast-forward/phpdoc-bootstrap-template/commits/v1.0.0
 
+[2.3.0]: https://github.com/php-fast-forward/phpdoc-bootstrap-template/compare/v2.2.7...v2.3.0
 [2.2.7]: https://github.com/php-fast-forward/phpdoc-bootstrap-template/compare/v2.2.6...v2.2.7
 [2.2.6]: https://github.com/php-fast-forward/phpdoc-bootstrap-template/compare/v2.2.5...v2.2.6
 [2.2.5]: https://github.com/php-fast-forward/phpdoc-bootstrap-template/compare/v2.2.4...v2.2.5
